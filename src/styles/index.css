@@ -1,3 +1,19 @@
-#root img {
-    width: 100% !important ;
+body {
+   background-image: url("https://i.pinimg.com/564x/e9/ee/ab/e9eeab598df2846275cc6acbd17362fd.jpg");
+   background-repeat: no-repeat;
+   background-size: cover;
+
 }
+
+.container-fluid1 {
+   background-image: url("https://cdn.wallpapersafari.com/15/7/5SHpa0.jpg");
+   background-size: cover;
+   background-repeat: no-repeat;
+   background-position: center;
+   height: 1000px;
+   width: 90%;
+   margin: auto;
+   margin-top: 20px;
+   border-radius: 10px;
+}
+

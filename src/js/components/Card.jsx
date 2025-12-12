@@ -2,8 +2,8 @@ export const Card = ({pokemon}) => {
     
     
     return (
-        <div className="col-ms-md-12 justify-content-center d-flex inline-block p-3">
-            <div className="card ">
+        <div className="col-sm-6 col-md-3 justify-content-center d-flex inline-block p-3">
+            <div className= "card bg-success p-2 text-dark bg-opacity-50" >
                 <div className="d-flex justify-content-center" style={{width: "100%", overflow:"hidden", }}>
                     <img src={pokemon.imagen} className="card-img-top" alt="..." />
                 </div>
